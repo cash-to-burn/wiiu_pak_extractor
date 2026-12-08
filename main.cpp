@@ -189,7 +189,7 @@ void print_help()
         << "\n"
         << "How to use it : "
         << "\n"
-        << "    ./main -pak file.pak -output output_file -decode (if you wanna decode the wem files)"
+        << "    ./main -pak file.pak -output output_file -decode (if you want decode the wem files)"
         << "\n \n";
 }
 
