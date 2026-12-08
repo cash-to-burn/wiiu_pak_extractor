@@ -10,7 +10,7 @@ And It worked Fine, i didnt test it with other files/games so try it by your sel
 
 How to use it : 
 
-    ./main -pak file.pak -output output_file -decode (if you wanna decode the wem files)
+    ./main -pak file.pak -output output_file -decode (if you want decode the wem files)
 
 
 ---
