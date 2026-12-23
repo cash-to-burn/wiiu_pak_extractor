@@ -1,27 +1,24 @@
 # wiiu_pak_extractor
 
----
+A simple PAK extractor and decoder.
 
- ---[PAK extractor And Decoder]---
- 
-I did use it on Bayonetta 2 (wiiu) extracted/sound/pck/All.pck File
+Tested on **Bayonetta 2 (Wii U)** using `extracted/sound/pck/All.pck` and it worked fine. Other files and games have not been tested, so try it yourself.
 
-And It worked Fine, i didnt test it with other files/games so try it by your self
-
-How to use it : 
-
-    ./main -pak file.pak -output output_file -decode (if you want decode the wem files)
-
-
----
-
-# You can Build it with :
+## Build
 
 ```bash
-
-git clone https://github.com/cash-to-burn/wiiu_pak_extractor.git
+git clone [https://github.com/cash-to-burn/wiiu_pak_extractor.git](https://github.com/cash-to-burn/wiiu_pak_extractor.git)
 cd wiiu_pak_extractor
 cmake -S . -B build
 cmake --build build/
-
 ```
+
+## Usage
+
+```bash
+./main -pak file.pak -output output_file -decode
+```
+
+- `-pak file.pak` — Input PAK file
+- `-output output_file` — Output file
+- `-decode` — Optional flag to decode the extracted `.wem` files
